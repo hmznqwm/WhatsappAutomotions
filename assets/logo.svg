@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180" role="img" aria-label="WhatsappAutomotions Go Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25D366"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#00ADD8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="4" y="4" width="632" height="172" rx="22" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Shield + Chat Bubble Icon -->
+  <g transform="translate(36, 34)">
+    <path d="M56 6 L102 24 V58 C102 86 82 104 56 112 C30 104 10 86 10 58 V24 Z" fill="#0F172A" stroke="url(#shieldStroke)" stroke-width="3.5"/>
+    <!-- Chat bubble inside shield -->
+    <path d="M56 32 C41 32 29 42 29 55 C29 61 32 67 37 71 L34 81 L45 77 C48 78 52 79 56 79 C71 79 83 69 83 55 C83 42 71 32 56 32 Z" fill="url(#accentGrad)"/>
+    <!-- AI Lightning Bolt -->
+    <path d="M59 42 L48 56 H56 L53 69 L65 54 H57 Z" fill="#0B1220"/>
+  </g>
+
+  <!-- Brand Text -->
+  <text x="172" y="80" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#F8FAFC" letter-spacing="-0.5">
+    Whatsapp<tspan fill="#34D399">Automotions</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="174" y="108" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#94A3B8">
+    Self-Hosted Go WhatsApp AI &amp; Guardrail Engine
+  </text>
+
+  <!-- Author Badge -->
+  <rect x="174" y="124" width="186" height="26" rx="13" fill="#132A2E" stroke="#34D399" stroke-width="1"/>
+  <text x="267" y="141" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6EE7B7" letter-spacing="0.6">
+    BY HAMIZAN QOWIEM
+  </text>
+
+  <!-- Go Badge -->
+  <rect x="370" y="124" width="132" height="26" rx="13" fill="#0C2233" stroke="#00ADD8" stroke-width="1"/>
+  <text x="436" y="141" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38BDF8" letter-spacing="0.5">
+    GO • ZERO CGO
+  </text>
+</svg>

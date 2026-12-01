@@ -1,0 +1,17 @@
+[
+  {
+    "keywords": ["halo", "hai", "assalamualaikum", "permisi", "pagi", "siang", "sore", "malam"],
+    "question": "Sapaan awal",
+    "answer": "Halo! Terima kasih sudah menghubungi. Ada yang bisa saya bantu hari ini?"
+  },
+  {
+    "keywords": ["jam kerja", "buka", "operasional", "kapan buka"],
+    "question": "Jam operasional",
+    "answer": "Jam operasional kami Senin–Jumat pukul 09.00–17.00 WIB. Pesan di luar jam tersebut akan dibalas pada hari kerja berikutnya."
+  },
+  {
+    "keywords": ["lokasi", "alamat", "dimana"],
+    "question": "Alamat / lokasi",
+    "answer": "Untuk detail lokasi atau janji temu, silakan sampaikan keperluan Anda terlebih dahulu agar pemilik akun bisa mengirimkan detailnya."
+  }
+]

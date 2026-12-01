@@ -1,0 +1,24 @@
+# Secrets & local runtime data
+.env
+.env.*
+!.env.example
+auth_info/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.key
+
+# Build artifacts & binaries
+bin/
+dist/
+*.exe
+/wa-auto
+coverage.out
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

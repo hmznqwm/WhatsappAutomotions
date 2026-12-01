@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Test with race detector
+        run: go test -race -v ./...
+
+      - name: Cross-compile pure-Go binaries (zero CGO)
+        env:
+          CGO_ENABLED: "0"
+        run: |
+          mkdir -p dist
+          GOOS=linux   GOARCH=amd64 go build -trimpath -ldflags="-s -w" -o dist/wa-auto-linux-amd64 ./cmd/wa-auto
+          GOOS=linux   GOARCH=arm64 go build -trimpath -ldflags="-s -w" -o dist/wa-auto-linux-arm64 ./cmd/wa-auto
+          GOOS=windows GOARCH=amd64 go build -trimpath -ldflags="-s -w" -o dist/wa-auto-windows-amd64.exe ./cmd/wa-auto
+          GOOS=darwin  GOARCH=arm64 go build -trimpath -ldflags="-s -w" -o dist/wa-auto-darwin-arm64 ./cmd/wa-auto
+          ls -lh dist/

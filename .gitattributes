@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.go linguist-detectable=true
+*.sh eol=lf
+*.yml eol=lf
+*.yaml eol=lf
